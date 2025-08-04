@@ -1,0 +1,28 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start" : "nodemon --inspect index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TQThien32/nodeJS_begin.git"
+  },
+  "keywords": [
+    "nodejs",
+    "begin"
+  ],
+  "author": "thien",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TQThien32/nodeJS_begin/issues"
+  },
+  "homepage": "https://github.com/TQThien32/nodeJS_begin#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
